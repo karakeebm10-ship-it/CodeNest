@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeNest — تعلّم البرمجة بالممارسة</title>
+  <meta name="description" content="CodeNest منصة برمجة تفاعلية تجمع التعلم والتطبيق في مكان واحد. اكتب كودك، شغّله فورًا، وابنِ مشاريعك من غير تثبيت أي برامج." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">
+          <i class="fas fa-code"></i>
+        </div>
+        <span class="logo-text">CodeNest</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">المميزات</a></li>
+        <li><a href="#how-it-works">كيف يعمل</a></li>
+        <li><a href="#projects">المشاريع</a></li>
+        <li><a href="#lessons">الدروس</a></li>
+        <li><a href="#pricing">الأسعار</a></li>
+        <li><a href="#faq">الأسئلة الشائعة</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">تسجيل الدخول</a>
+        <a href="#" class="btn-primary">ابدأ مجانًا</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+    <div class="hero-bg-glow glow-3"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>منصة برمجة تفاعلية جديدة</span>
+        </div>
+
+        <h1 class="hero-title">
+          تعلّم البرمجة
+          <br />
+          <span class="gradient-text">بالممارسة الحقيقية</span>
+          <br />
+          وابنِ مشاريعك فورًا
+        </h1>
+
+        <p class="hero-subtitle">
+          <strong>CodeNest</strong> هي منصة برمجة تفاعلية تجمع بين التعلم العملي، محرر كود مباشر داخل المتصفح، ومكتبة مشاريع جاهزة — كل ده في مكان واحد من غير أي إعدادات.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#" class="btn-hero-primary">
+            <i class="fas fa-rocket"></i>
+            ابدأ البرمجة الآن
+          </a>
+          <a href="#how-it-works" class="btn-hero-secondary">
+            <i class="fas fa-play-circle"></i>
+            شاهد كيف يعمل
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <i class="fas fa-check-circle"></i> مجاني تمامًا للبدء
+          <span class="sep">•</span>
+          <i class="fas fa-check-circle"></i> لا تثبيت مطلوب
+          <span class="sep">•</span>
+          <i class="fas fa-check-circle"></i> يعمل من المتصفح
+        </div>
+      </div>
+
+      <!-- Hero Code Editor Mockup -->
+      <div class="hero-visual">
+        <div class="editor-mockup">
+          <div class="editor-header">
+            <div class="editor-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="editor-tabs">
+              <span class="tab active">index.html</span>
+              <span class="tab">style.css</span>
+              <span class="tab">script.js</span>
+            </div>
+          </div>
+          <div class="editor-body">
+            <div class="editor-lines">
+              <span class="line-num">1</span>
+              <span class="line-num">2</span>
+              <span class="line-num">3</span>
+              <span class="line-num">4</span>
+              <span class="line-num">5</span>
+              <span class="line-num">6</span>
+              <span class="line-num">7</span>
+              <span class="line-num">8</span>
+              <span class="line-num">9</span>
+              <span class="line-num">10</span>
+            </div>
+            <div class="editor-code">
+              <div class="code-line"><span class="c-tag">&lt;!DOCTYPE</span> <span class="c-attr">html</span><span class="c-tag">&gt;</span></div>
+              <div class="code-line"><span class="c-tag">&lt;html&gt;</span></div>
+              <div class="code-line indent"><span class="c-tag">&lt;head&gt;</span></div>
+              <div class="code-line indent2"><span class="c-tag">&lt;title&gt;</span><span class="c-text">مرحبًا بالعالم</span><span class="c-tag">&lt;/title&gt;</span></div>
+              <div class="code-line indent"><span class="c-tag">&lt;/head&gt;</span></div>
+              <div class="code-line indent"><span class="c-tag">&lt;body&gt;</span></div>
+              <div class="code-line indent2"><span class="c-tag">&lt;h1</span> <span class="c-attr">class</span><span class="c-eq">=</span><span class="c-str">"hero"</span><span class="c-tag">&gt;</span></div>
+              <div class="code-line indent3"><span class="c-text">أهلًا بك في CodeNest</span><span class="c-cursor">|</span></div>
+              <div class="code-line indent2"><span class="c-tag">&lt;/h1&gt;</span></div>
+              <div class="code-line indent"><span class="c-tag">&lt;/body&gt;</span></div>
+            </div>
+          </div>
+          <div class="editor-footer">
+            <div class="run-btn">
+              <i class="fas fa-play"></i>
+              <span>تشغيل</span>
+            </div>
+            <div class="editor-status">
+              <span class="status-dot"></span>
+              <span>جاهز</span>
+            </div>
+          </div>
+          <!-- Preview panel -->
+          <div class="preview-panel">
+            <div class="preview-header">
+              <span><i class="fas fa-globe"></i> المعاينة المباشرة</span>
+            </div>
+            <div class="preview-body">
+              <h3 class="preview-heading">أهلًا بك في CodeNest</h3>
+              <p class="preview-text">ابدأ رحلتك في البرمجة الآن!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-num" data-count="12000">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">مستخدم نشط</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="200">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">مشروع جاهز</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="50">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">درس تفاعلي</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="8">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">لغات برمجة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY SECTION ===== -->
+  <section class="why-section" id="why">
+    <div class="container">
+      <div class="section-tag">لماذا CodeNest؟</div>
+      <h2 class="section-title">كل ما تحتاجه لتتعلم البرمجة<br /><span class="gradient-text">في مكان واحد</span></h2>
+      <p class="section-subtitle">بدل ما تتنقل بين فيديوهات، محررات خارجية، ومصادر مشتتة، CodeNest يقدّم لك تجربة متكاملة تساعدك على الفهم والتطبيق في نفس اللحظة.</p>
+
+      <div class="compare-grid">
+        <div class="compare-card bad">
+          <div class="compare-icon"><i class="fas fa-times-circle"></i></div>
+          <h3>الطريقة التقليدية</h3>
+          <ul class="compare-list">
+            <li><i class="fas fa-times"></i> تشاهد فيديوهات طويلة بدون تطبيق</li>
+            <li><i class="fas fa-times"></i> تحتاج تثبيت بيئة تطوير معقدة</li>
+            <li><i class="fas fa-times"></i> تنتقل بين أدوات كثيرة ومتفرقة</li>
+            <li><i class="fas fa-times"></i> تبدأ من الصفحة الفارغة في كل مرة</li>
+            <li><i class="fas fa-times"></i> تفقد تقدمك إذا تركت التعلم فترة</li>
+          </ul>
+        </div>
+        <div class="compare-vs">
+          <div class="vs-circle">VS</div>
+        </div>
+        <div class="compare-card good">
+          <div class="compare-icon"><i class="fas fa-check-circle"></i></div>
+          <h3>مع CodeNest</h3>
+          <ul class="compare-list">
+            <li><i class="fas fa-check"></i> تعلّم وطبّق في نفس اللحظة</li>
+            <li><i class="fas fa-check"></i> الكود يعمل مباشرة من المتصفح</li>
+            <li><i class="fas fa-check"></i> كل شيء في مكان واحد منظم</li>
+            <li><i class="fas fa-check"></i> مشاريع جاهزة تبدأ منها فورًا</li>
+            <li><i class="fas fa-check"></i> تقدمك محفوظ وتعود له في أي وقت</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-tag">المميزات الرئيسية</div>
+      <h2 class="section-title">تجربة برمجة مصممة لتكون<br /><span class="gradient-text">أبسط وأكثر عملية</span></h2>
+
+      <div class="features-grid">
+
+        <div class="feature-card featured">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <i class="fas fa-code"></i>
+            </div>
+          </div>
+          <div class="feature-content">
+            <h3>محرر كود مباشر داخل المتصفح</h3>
+            <p>اكتب الكود وشغّله فورًا بدون تنزيل أي برامج أو إعداد بيئة تطوير. يدعم تمييز الصياغة، الإكمال التلقائي، وعرض النتيجة في الوقت الحقيقي.</p>
+            <div class="feature-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <i class="fas fa-folder-open"></i>
+            </div>
+          </div>
+          <div class="feature-content">
+            <h3>مشاريع وأمثلة جاهزة</h3>
+            <p>استكشف مجموعة من المشاريع القابلة للتعديل والتشغيل فورًا. تعلم من خلال القراءة والتجربة والتطوير على أمثلة واقعية.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <i class="fas fa-book-open"></i>
+            </div>
+          </div>
+          <div class="feature-content">
+            <h3>دروس قصيرة وتفاعلية</h3>
+            <p>محتوى قصير يشرح الفكرة بسرعة ثم ينقلك مباشرة للتطبيق العملي. دون دروس طويلة أو محاضرات مملة.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <i class="fas fa-users"></i>
+            </div>
+          </div>
+          <div class="feature-content">
+            <h3>مجتمع يشارك ويتعاون</h3>
+            <p>شارك مشاريعك، استكشف أعمال الآخرين، واستفد من الأفكار والملاحظات من مجتمع يحب البناء والتجربة.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+          </div>
+          <div class="feature-content">
+            <h3>تتبع التقدم في رحلتك</h3>
+            <p>احفظ مشاريعك، راقب إنجازاتك، وارجع لأي درس أو تجربة سابقة بسهولة في أي وقت.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+          </div>
+          <div class="feature-content">
+            <h3>بدء فوري بلا إعداد</h3>
+            <p>افتح المتصفح وابدأ خلال ثوانٍ. لا تثبيت، لا إعدادات، لا تعقيد — فقط اكتب وشغّل.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-section" id="how-it-works">
+    <div class="container">
+      <div class="section-tag">كيف يعمل</div>
+      <h2 class="section-title">ابدأ رحلتك في <span class="gradient-text">ثلاث خطوات</span></h2>
+      <p class="section-subtitle">بدون تعقيد أو تجهيزات طويلة — فقط افتح المتصفح وابدأ</p>
+
+      <div class="steps-container">
+        <div class="step-line"></div>
+        <div class="steps-grid">
+
+          <div class="step-card" data-step="1">
+            <div class="step-number">01</div>
+            <div class="step-icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3>اختر درسًا أو مشروعًا</h3>
+            <p>ابدأ من مسار تعليمي مناسب لمستواك، أو افتح مشروعًا جاهزًا للتجربة المباشرة.</p>
+          </div>
+
+          <div class="step-connector"><i class="fas fa-arrow-left"></i></div>
+
+          <div class="step-card" data-step="2">
+            <div class="step-number">02</div>
+            <div class="step-icon">
+              <i class="fas fa-terminal"></i>
+            </div>
+            <h3>عدّل على الكود وشغّله</h3>
+            <p>جرّب أفكارك فورًا داخل المحرر، وشاهد النتيجة في نفس اللحظة بدون انتظار.</p>
+          </div>
+
+          <div class="step-connector"><i class="fas fa-arrow-left"></i></div>
+
+          <div class="step-card" data-step="3">
+            <div class="step-number">03</div>
+            <div class="step-icon">
+              <i class="fas fa-save"></i>
+            </div>
+            <h3>احفظ تقدمك وواصل البناء</h3>
+            <p>ارجع لاحقًا لنفس المشروع، طوّره أكثر، أو ابدأ مشروعًا جديدًا بثقة أكبر.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-tag">مكتبة المشاريع</div>
+      <h2 class="section-title">مشاريع جاهزة لتبدأ منها <span class="gradient-text">فورًا</span></h2>
+      <p class="section-subtitle">بدل ما تبدأ من الصفر، اختر مشروعًا جاهزًا، افتحه، عدّل عليه، وشغّله فورًا</p>
+
+      <!-- Filter Tabs -->
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="beginner">مبتدئ</button>
+        <button class="filter-btn" data-filter="intermediate">متوسط</button>
+        <button class="filter-btn" data-filter="advanced">متقدم</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card" data-level="beginner">
+          <div class="project-preview">
+            <div class="project-mockup todo">
+              <div class="mock-header">✅ قائمة المهام</div>
+              <div class="mock-item done"><i class="fas fa-check"></i> تعلم HTML</div>
+              <div class="mock-item done"><i class="fas fa-check"></i> تعلم CSS</div>
+              <div class="mock-item"><i class="far fa-circle"></i> تعلم JavaScript</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="level-badge beginner">مبتدئ</span>
+              <span class="lang-badge">HTML/CSS/JS</span>
+            </div>
+            <h3>تطبيق قائمة المهام</h3>
+            <p>تعلّم إدارة البيانات، التفاعل مع الواجهة، وتنظيم المهام عبر مشروع عملي كامل.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-eye"></i> 2.4k مشاهدة</span>
+              <a href="#" class="btn-project">افتح المشروع <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-level="intermediate">
+          <div class="project-preview">
+            <div class="project-mockup weather">
+              <div class="mock-weather-icon">☀️</div>
+              <div class="mock-weather-temp">28°C</div>
+              <div class="mock-weather-city">القاهرة</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="level-badge intermediate">متوسط</span>
+              <span class="lang-badge">JavaScript API</span>
+            </div>
+            <h3>تطبيق الطقس</h3>
+            <p>تعرّف على التعامل مع APIs الخارجية وعرض البيانات الديناميكية بشكل عملي.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-eye"></i> 1.8k مشاهدة</span>
+              <a href="#" class="btn-project">افتح المشروع <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-level="beginner">
+          <div class="project-preview">
+            <div class="project-mockup portfolio">
+              <div class="mock-avatar">👤</div>
+              <div class="mock-name">أحمد محمد</div>
+              <div class="mock-title">مطوّر ويب</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="level-badge beginner">مبتدئ</span>
+              <span class="lang-badge">HTML/CSS</span>
+            </div>
+            <h3>صفحة بورتفوليو شخصية</h3>
+            <p>أنشئ صفحة شخصية أنيقة وتعلّم أساسيات تصميم الواجهات والـ Responsive design.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-eye"></i> 3.1k مشاهدة</span>
+              <a href="#" class="btn-project">افتح المشروع <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-level="intermediate">
+          <div class="project-preview">
+            <div class="project-mockup quiz">
+              <div class="mock-question">ما هو الـ HTML؟</div>
+              <div class="mock-option correct">✓ لغة ترميز</div>
+              <div class="mock-option">لغة برمجة</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="level-badge intermediate">متوسط</span>
+              <span class="lang-badge">JavaScript</span>
+            </div>
+            <h3>تطبيق اختبارات تفاعلي</h3>
+            <p>طبّق المنطق البرمجي وبناء تجربة مستخدم بسيطة وتفاعلية مع نظام تقييم الإجابات.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-eye"></i> 1.5k مشاهدة</span>
+              <a href="#" class="btn-project">افتح المشروع <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-level="advanced">
+          <div class="project-preview">
+            <div class="project-mockup chat">
+              <div class="mock-msg right">مرحبًا 👋</div>
+              <div class="mock-msg left">أهلًا! كيف أساعدك؟</div>
+              <div class="mock-input-bar">اكتب رسالة...</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="level-badge advanced">متقدم</span>
+              <span class="lang-badge">JS / WebSocket</span>
+            </div>
+            <h3>تطبيق دردشة فورية</h3>
+            <p>ابنِ تطبيق دردشة بسيطًا وتعلّم مفاهيم الـ Real-time communication وإدارة الحالة.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-eye"></i> 980 مشاهدة</span>
+              <a href="#" class="btn-project">افتح المشروع <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" data-level="advanced">
+          <div class="project-preview">
+            <div class="project-mockup ecommerce">
+              <div class="mock-product">🛍️ متجر إلكتروني</div>
+              <div class="mock-price">199 ر.س</div>
+              <div class="mock-btn-cart">أضف للسلة</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="level-badge advanced">متقدم</span>
+              <span class="lang-badge">React / API</span>
+            </div>
+            <h3>متجر إلكتروني بسيط</h3>
+            <p>تعلّم بناء واجهات معقدة مع إدارة السلة، الفلاتر، والتصفح الديناميكي للمنتجات.</p>
+            <div class="project-footer">
+              <span><i class="fas fa-eye"></i> 760 مشاهدة</span>
+              <a href="#" class="btn-project">افتح المشروع <i class="fas fa-arrow-left"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="#" class="btn-outline">
+          استعرض كل المشاريع
+          <i class="fas fa-arrow-left"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LESSONS ===== -->
+  <section class="lessons-section" id="lessons">
+    <div class="container">
+      <div class="section-tag">الدروس التفاعلية</div>
+      <h2 class="section-title">ابدأ من حيث أنت، وتقدم<br /><span class="gradient-text">بالمستوى الذي يناسبك</span></h2>
+      <p class="section-subtitle">مسارات تعليمية منظمة تأخذك من الصفر إلى الاحتراف خطوة بخطوة</p>
+
+      <div class="paths-grid">
+
+        <div class="path-card">
+          <div class="path-num">01</div>
+          <div class="path-icon"><i class="fas fa-seedling"></i></div>
+          <div class="path-content">
+            <h3>أساسيات البرمجة</h3>
+            <p>ابدأ بأساسيات البرمجة، المتغيرات، الشروط، الحلقات، والدوال من خلال أمثلة وتمارين قصيرة.</p>
+            <div class="path-meta">
+              <span><i class="fas fa-play-circle"></i> 12 درس</span>
+              <span><i class="fas fa-clock"></i> 3 ساعات</span>
+              <span class="path-level">مبتدئ</span>
+            </div>
+            <div class="path-progress">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="path-card">
+          <div class="path-num">02</div>
+          <div class="path-icon"><i class="fas fa-globe"></i></div>
+          <div class="path-content">
+            <h3>تطوير الويب</h3>
+            <p>ابنِ صفحات وتطبيقات تفاعلية باستخدام HTML وCSS وJavaScript خطوة بخطوة.</p>
+            <div class="path-meta">
+              <span><i class="fas fa-play-circle"></i> 18 درس</span>
+              <span><i class="fas fa-clock"></i> 5 ساعات</span>
+              <span class="path-level">متوسط</span>
+            </div>
+            <div class="path-progress">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="path-card">
+          <div class="path-num">03</div>
+          <div class="path-icon"><i class="fas fa-hammer"></i></div>
+          <div class="path-content">
+            <h3>مشاريع تطبيقية</h3>
+            <p>انتقل من تعلم المفاهيم إلى تنفيذ مشاريع حقيقية تعزز فهمك وثقتك في البرمجة.</p>
+            <div class="path-meta">
+              <span><i class="fas fa-play-circle"></i> 10 درس</span>
+              <span><i class="fas fa-clock"></i> 4 ساعات</span>
+              <span class="path-level">متوسط</span>
+            </div>
+            <div class="path-progress">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="path-card">
+          <div class="path-num">04</div>
+          <div class="path-icon"><i class="fas fa-rocket"></i></div>
+          <div class="path-content">
+            <h3>مهارات متقدمة</h3>
+            <p>اختبر أفكارك، حسّن مشاريعك، وواصل التعلم من خلال التعديل على أمثلة أكثر تعقيدًا.</p>
+            <div class="path-meta">
+              <span><i class="fas fa-play-circle"></i> 15 درس</span>
+              <span><i class="fas fa-clock"></i> 6 ساعات</span>
+              <span class="path-level">متقدم</span>
+            </div>
+            <div class="path-progress">
+              <div class="progress-bar" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOR WHO ===== -->
+  <section class="forwho-section">
+    <div class="container">
+      <div class="section-tag">لمن CodeNest؟</div>
+      <h2 class="section-title">المنصة مناسبة لك <span class="gradient-text">إذا كنت...</span></h2>
+
+      <div class="forwho-grid">
+        <div class="forwho-card">
+          <div class="forwho-emoji">🌱</div>
+          <h3>مبتدئًا</h3>
+          <p>تبحث عن طريقة سهلة وعملية لفهم البرمجة بدون تعقيد أو تجهيزات كثيرة تعيق بدايتك.</p>
+        </div>
+        <div class="forwho-card">
+          <div class="forwho-emoji">🎓</div>
+          <h3>طالبًا</h3>
+          <p>تريد مساحة مرنة للتجربة، التدريب، وتنفيذ المشاريع الدراسية بسرعة وسهولة.</p>
+        </div>
+        <div class="forwho-card">
+          <div class="forwho-emoji">🎨</div>
+          <h3>هاويًا</h3>
+          <p>تحب بناء أفكار صغيرة وممتعة، وتجربة مشاريع جديدة من وقت لآخر بدون التزامات.</p>
+        </div>
+        <div class="forwho-card">
+          <div class="forwho-emoji">💻</div>
+          <h3>مطوّرًا</h3>
+          <p>تحتاج بيئة سريعة لاختبار فكرة، تجربة snippet، أو بناء prototype بدون setup طويل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMUNITY ===== -->
+  <section class="community-section" id="community">
+    <div class="container">
+      <div class="community-inner">
+        <div class="community-text">
+          <div class="section-tag">المجتمع</div>
+          <h2 class="section-title">تعلّم مع مجتمع<br /><span class="gradient-text">يحب البناء</span></h2>
+          <p>البرمجة ليست رحلة فردية دائمًا. في CodeNest يمكنك مشاركة ما تبنيه، استكشاف مشاريع الآخرين، الحصول على أفكار جديدة، وتطوير مهاراتك من خلال التفاعل المستمر.</p>
+          <ul class="community-features">
+            <li><i class="fas fa-share-alt"></i> شارك مشاريعك بسهولة</li>
+            <li><i class="fas fa-lightbulb"></i> استلهم من أعمال الآخرين</li>
+            <li><i class="fas fa-comment-dots"></i> احصل على feedback مفيد</li>
+            <li><i class="fas fa-code-branch"></i> Fork وعدّل على مشاريع الآخرين</li>
+          </ul>
+          <a href="#" class="btn-primary mt-4">انضم للمجتمع</a>
+        </div>
+        <div class="community-visual">
+          <div class="community-feed">
+            <div class="feed-card">
+              <div class="feed-user">
+                <div class="feed-avatar av1">أ</div>
+                <div class="feed-info">
+                  <span class="feed-name">أحمد خالد</span>
+                  <span class="feed-time">منذ ساعتين</span>
+                </div>
+              </div>
+              <div class="feed-content">
+                <p>شاركت أول مشروع لي 🎉 تطبيق قائمة مهام بـ JavaScript!</p>
+                <div class="feed-project-tag"><i class="fas fa-code"></i> Todo App - JavaScript</div>
+              </div>
+              <div class="feed-actions">
+                <span><i class="fas fa-heart"></i> 24</span>
+                <span><i class="fas fa-comment"></i> 8</span>
+                <span><i class="fas fa-code-branch"></i> Fork</span>
+              </div>
+            </div>
+            <div class="feed-card">
+              <div class="feed-user">
+                <div class="feed-avatar av2">س</div>
+                <div class="feed-info">
+                  <span class="feed-name">سارة محمود</span>
+                  <span class="feed-time">منذ 4 ساعات</span>
+                </div>
+              </div>
+              <div class="feed-content">
+                <p>أنهيت مسار أساسيات البرمجة بالكامل 💪 جاهزة للمسار التالي!</p>
+                <div class="feed-project-tag"><i class="fas fa-trophy"></i> أتممت: أساسيات البرمجة</div>
+              </div>
+              <div class="feed-actions">
+                <span><i class="fas fa-heart"></i> 41</span>
+                <span><i class="fas fa-comment"></i> 15</span>
+                <span><i class="fas fa-thumbs-up"></i> تشجيع</span>
+              </div>
+            </div>
+            <div class="feed-card">
+              <div class="feed-user">
+                <div class="feed-avatar av3">م</div>
+                <div class="feed-info">
+                  <span class="feed-name">محمد عمر</span>
+                  <span class="feed-time">منذ 6 ساعات</span>
+                </div>
+              </div>
+              <div class="feed-content">
+                <p>من يساعدني في فهم الـ async/await؟ تعلقت في هذا الجزء 😅</p>
+              </div>
+              <div class="feed-actions">
+                <span><i class="fas fa-heart"></i> 7</span>
+                <span><i class="fas fa-comment"></i> 12 إجابة</span>
+                <span><i class="fas fa-share"></i> شارك</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRESS SECTION ===== -->
+  <section class="progress-section">
+    <div class="container">
+      <div class="progress-inner">
+        <div class="progress-visual">
+          <div class="dashboard-mockup">
+            <div class="dash-header">
+              <div class="dash-avatar">أ</div>
+              <div>
+                <div class="dash-name">أحمد محمد</div>
+                <div class="dash-level">⚡ مستوى 4 — مطوّر ناشئ</div>
+              </div>
+            </div>
+            <div class="dash-stats">
+              <div class="dash-stat">
+                <span class="ds-num">12</span>
+                <span class="ds-label">درس مكتمل</span>
+              </div>
+              <div class="dash-stat">
+                <span class="ds-num">5</span>
+                <span class="ds-label">مشروع حُفظ</span>
+              </div>
+              <div class="dash-stat">
+                <span class="ds-num">7</span>
+                <span class="ds-label">يوم streak</span>
+              </div>
+            </div>
+            <div class="dash-progress-section">
+              <div class="dp-label">
+                <span>تطوير الويب</span>
+                <span>65%</span>
+              </div>
+              <div class="dp-bar"><div class="dp-fill" style="width: 65%"></div></div>
+              <div class="dp-label">
+                <span>أساسيات البرمجة</span>
+                <span>100%</span>
+              </div>
+              <div class="dp-bar"><div class="dp-fill completed" style="width: 100%"></div></div>
+              <div class="dp-label">
+                <span>مشاريع تطبيقية</span>
+                <span>30%</span>
+              </div>
+              <div class="dp-bar"><div class="dp-fill" style="width: 30%"></div></div>
+            </div>
+            <div class="dash-recent">
+              <div class="dr-title">آخر نشاط</div>
+              <div class="dr-item"><i class="fas fa-code"></i> أكمل درس: الدوال في JavaScript</div>
+              <div class="dr-item"><i class="fas fa-folder"></i> حفظ: Todo App v2</div>
+            </div>
+          </div>
+        </div>
+        <div class="progress-text">
+          <div class="section-tag">متابعة التقدم</div>
+          <h2 class="section-title">تقدّمك واضح ومحفوظ<br /><span class="gradient-text">دائمًا</span></h2>
+          <p>تابع الدروس التي أنهيتها، المشاريع التي عملت عليها، والخطوات التي قطعتها في رحلتك التعليمية. CodeNest يساعدك على رؤية تقدمك بوضوح.</p>
+          <ul class="progress-features">
+            <li><i class="fas fa-check-circle"></i> احفظ مشاريعك في أي وقت</li>
+            <li><i class="fas fa-check-circle"></i> راجع محاولاتك السابقة</li>
+            <li><i class="fas fa-check-circle"></i> واصل من حيث توقفت</li>
+            <li><i class="fas fa-check-circle"></i> شاهد تطورك مع الوقت</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <div class="section-tag">الأسعار</div>
+      <h2 class="section-title">ابدأ مجانًا، وطوّر تجربتك<br /><span class="gradient-text">عندما تكون مستعدًا</span></h2>
+      <p class="section-subtitle">اختر الخطة التي تناسبك — ولا تحتاج بطاقة ائتمان للبدء</p>
+
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-badge-top">الأكثر شيوعًا للبدء</div>
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fas fa-leaf"></i></div>
+            <h3>مجاني</h3>
+            <div class="pricing-price">
+              <span class="price-amount">0</span>
+              <span class="price-currency">ر.س</span>
+              <span class="price-period">/ شهريًا</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> محرر كود مباشر</li>
+            <li><i class="fas fa-check"></i> 10 مشاريع جاهزة</li>
+            <li><i class="fas fa-check"></i> الدروس الأساسية</li>
+            <li><i class="fas fa-check"></i> حفظ 3 مشاريع</li>
+            <li><i class="fas fa-check"></i> المشاركة في المجتمع</li>
+            <li class="disabled"><i class="fas fa-times"></i> المشاريع المتقدمة</li>
+            <li class="disabled"><i class="fas fa-times"></i> مسارات تعليمية كاملة</li>
+          </ul>
+          <a href="#" class="btn-pricing-outline">ابدأ مجانًا</a>
+        </div>
+
+        <div class="pricing-card pro">
+          <div class="pricing-badge-top popular">🔥 الأكثر طلبًا</div>
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fas fa-rocket"></i></div>
+            <h3>برو</h3>
+            <div class="pricing-price">
+              <span class="price-amount">29</span>
+              <span class="price-currency">ر.س</span>
+              <span class="price-period">/ شهريًا</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> كل مزايا المجاني</li>
+            <li><i class="fas fa-check"></i> 200+ مشروع جاهز</li>
+            <li><i class="fas fa-check"></i> جميع المسارات التعليمية</li>
+            <li><i class="fas fa-check"></i> مشاريع غير محدودة</li>
+            <li><i class="fas fa-check"></i> أولوية الدعم</li>
+            <li><i class="fas fa-check"></i> شهادات إتمام</li>
+            <li><i class="fas fa-check"></i> مشاريع خاصة</li>
+          </ul>
+          <a href="#" class="btn-pricing-primary">ابدأ التجربة المجانية</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-badge-top">للمؤسسات والمجموعات</div>
+          <div class="pricing-header">
+            <div class="pricing-icon"><i class="fas fa-building"></i></div>
+            <h3>مؤسسي</h3>
+            <div class="pricing-price">
+              <span class="price-amount">تواصل</span>
+              <span class="price-period">معنا</span>
+            </div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> كل مزايا البرو</li>
+            <li><i class="fas fa-check"></i> إدارة الفريق</li>
+            <li><i class="fas fa-check"></i> لوحة تحكم المجموعة</li>
+            <li><i class="fas fa-check"></i> محتوى مخصص</li>
+            <li><i class="fas fa-check"></i> دعم مخصص 24/7</li>
+            <li><i class="fas fa-check"></i> تقارير التقدم للمجموعة</li>
+            <li><i class="fas fa-check"></i> تكامل مع أنظمة التعليم</li>
+          </ul>
+          <a href="#" class="btn-pricing-outline">تواصل معنا</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-tag">آراء المستخدمين</div>
+      <h2 class="section-title">ماذا يقول <span class="gradient-text">مستخدمونا؟</span></h2>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"CodeNest غيّر طريقة تعلمي للبرمجة كليًا. بدل ما أشوف فيديوهات وأنسى كل شيء، هنا أطبّق فورًا وأفهم أكتر."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar av1">أ</div>
+            <div>
+              <div class="t-name">أحمد الشمري</div>
+              <div class="t-role">طالب جامعي — متخصص حاسب</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card featured">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"أخيرًا منصة بتفهم إن المبتدئ محتاج يبدأ من مشروع حقيقي، مش من نظريات. المشاريع الجاهزة فكرة ذهبية."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar av2">س</div>
+            <div>
+              <div class="t-name">سارة المنصور</div>
+              <div class="t-role">مصممة تحولت لمطوّرة</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"كمطوّر محترج، أستخدم CodeNest لاختبار أفكاري السريعة. محرر الكود سلس جدًا وبيشتغل من غير أي تأخير."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar av3">م</div>
+            <div>
+              <div class="t-name">محمد الزهراني</div>
+              <div class="t-role">مطوّر Full Stack</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-tag">الأسئلة الشائعة</div>
+      <h2 class="section-title">كل ما تريد معرفته <span class="gradient-text">عن CodeNest</span></h2>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>هل أحتاج إلى تثبيت أي برامج؟</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>لا. يمكنك كتابة وتشغيل الكود مباشرة من المتصفح بدون أي إعدادات معقدة. كل شيء جاهز من أول ثانية.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>هل CodeNest مناسب للمبتدئين تمامًا؟</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>نعم، المنصة مصممة لتكون سهلة وواضحة، مع دروس قصيرة ومشاريع عملية تساعدك على التعلم خطوة بخطوة حتى لو لم تكتب سطر كود في حياتك قبل كده.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>هل يمكنني حفظ مشاريعي؟</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>بالتأكيد. يمكنك حفظ مشاريعك والعودة إليها لاحقًا ومتابعة العمل عليها في أي وقت. الخطة المجانية تتيح حفظ 3 مشاريع، والخطة البرو تتيح عددًا غير محدود.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>ما هي لغات البرمجة المدعومة؟</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>حاليًا ندعم HTML، CSS، JavaScript، وPython. وهنضيف لغات إضافية مثل TypeScript، React، وغيرها قريبًا بشكل مستمر.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>هل المنصة مناسبة للمطورين المحترفين أيضًا؟</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>نعم، يمكن للمطورين استخدام CodeNest كبيئة سريعة لتجربة الأفكار، اختبار النماذج الأولية، أو استكشاف أمثلة جاهزة بدون الحاجة لإعداد بيئة تطوير محلية.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>كيف يختلف CodeNest عن الكورسات التقليدية؟</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>الكورسات التقليدية تفصل بين النظرية والتطبيق. في CodeNest، كل درس يحتوي على شرح + تطبيق مباشر في نفس المكان، وتبدأ من مشاريع حقيقية بدل الصفحة الفارغة.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="final-cta">
+    <div class="final-cta-glow"></div>
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-icon"><i class="fas fa-code"></i></div>
+        <h2>ابدأ رحلتك مع البرمجة<br /><span class="gradient-text">اليوم، مجانًا</span></h2>
+        <p>سواء كنت تتعلم لأول مرة، أو تبني مشروعك القادم، CodeNest يمنحك المساحة التي تحتاجها لتتعلم، تجرّب، وتطوّر أفكارك بثقة.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn-hero-primary large">
+            <i class="fas fa-rocket"></i>
+            ابدأ مجانًا الآن
+          </a>
+          <a href="#projects" class="btn-hero-secondary large">
+            <i class="fas fa-folder-open"></i>
+            استكشف المشاريع
+          </a>
+        </div>
+        <div class="cta-note">لا تحتاج بطاقة ائتمان • ابدأ خلال ثوانٍ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <div class="logo-icon"><i class="fas fa-code"></i></div>
+            <span class="logo-text">CodeNest</span>
+          </a>
+          <p>منصة برمجة تفاعلية تساعدك على تعلّم البرمجة وبناء المشاريع مباشرة من المتصفح.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>المنصة</h4>
+          <ul>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#projects">المشاريع</a></li>
+            <li><a href="#lessons">الدروس</a></li>
+            <li><a href="#pricing">الأسعار</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>المجتمع</h4>
+          <ul>
+            <li><a href="#">مشاريع المستخدمين</a></li>
+            <li><a href="#">المنتدى</a></li>
+            <li><a href="#">التحديات الأسبوعية</a></li>
+            <li><a href="#">المدونة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>الدعم</h4>
+          <ul>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+            <li><a href="#">مركز المساعدة</a></li>
+            <li><a href="#">تواصل معنا</a></li>
+            <li><a href="#">سياسة الخصوصية</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 CodeNest. جميع الحقوق محفوظة.</p>
+        <div class="footer-bottom-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

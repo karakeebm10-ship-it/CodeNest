@@ -1,0 +1,383 @@
+/* ===================================================
+   CodeNest — Main JavaScript
+   =================================================== */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  // ─────────────────────────────────────────────
+  // 1. NAVBAR — scroll behavior + hamburger
+  // ─────────────────────────────────────────────
+  const navbar = document.getElementById('navbar');
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    const spans = hamburger.querySelectorAll('span');
+    if (navLinks.classList.contains('open')) {
+      spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+      spans[1].style.opacity = '0';
+      spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+    } else {
+      spans[0].style.transform = '';
+      spans[1].style.opacity = '';
+      spans[2].style.transform = '';
+    }
+  });
+
+  // Close menu when link clicked
+  document.querySelectorAll('#navLinks a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      const spans = hamburger.querySelectorAll('span');
+      spans[0].style.transform = '';
+      spans[1].style.opacity = '';
+      spans[2].style.transform = '';
+    });
+  });
+
+  // Close on outside click
+  document.addEventListener('click', (e) => {
+    if (!navbar.contains(e.target) && navLinks.classList.contains('open')) {
+      navLinks.classList.remove('open');
+      const spans = hamburger.querySelectorAll('span');
+      spans[0].style.transform = '';
+      spans[1].style.opacity = '';
+      spans[2].style.transform = '';
+    }
+  });
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const target = anchor.getAttribute('href');
+      if (target === '#') return;
+      const el = document.querySelector(target);
+      if (el) {
+        e.preventDefault();
+        const offset = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-height') || '72');
+        const top = el.getBoundingClientRect().top + window.scrollY - offset - 16;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // ─────────────────────────────────────────────
+  // 2. SCROLL REVEAL
+  // ─────────────────────────────────────────────
+  // Add reveal class to all target elements
+  const revealSelectors = [
+    '.feature-card',
+    '.step-card',
+    '.project-card',
+    '.path-card',
+    '.forwho-card',
+    '.feed-card',
+    '.testimonial-card',
+    '.faq-item',
+    '.compare-card',
+    '.pricing-card',
+    '.stat-item',
+    '.section-tag',
+    '.section-title',
+    '.section-subtitle',
+    '.community-text',
+    '.community-visual',
+    '.progress-text',
+    '.progress-visual',
+    '.dashboard-mockup',
+  ];
+
+  revealSelectors.forEach(sel => {
+    document.querySelectorAll(sel).forEach((el, i) => {
+      el.classList.add('reveal');
+      if (i % 3 === 1) el.classList.add('reveal-delay-1');
+      if (i % 3 === 2) el.classList.add('reveal-delay-2');
+    });
+  });
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    revealObserver.observe(el);
+  });
+
+  // ─────────────────────────────────────────────
+  // 3. STATS COUNTER ANIMATION
+  // ─────────────────────────────────────────────
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounters();
+        statsObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const statsBar = document.querySelector('.stats-bar');
+  if (statsBar) statsObserver.observe(statsBar);
+
+  function animateCounters() {
+    document.querySelectorAll('.stat-num[data-count]').forEach(el => {
+      const target = parseInt(el.getAttribute('data-count'));
+      const duration = 1800;
+      const startTime = performance.now();
+
+      function update(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        // Ease out cubic
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(eased * target);
+        el.textContent = current.toLocaleString('ar-EG');
+        if (progress < 1) requestAnimationFrame(update);
+        else el.textContent = target.toLocaleString('ar-EG');
+      }
+
+      requestAnimationFrame(update);
+    });
+  }
+
+  // ─────────────────────────────────────────────
+  // 4. FAQ ACCORDION
+  // ─────────────────────────────────────────────
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const answer = item.querySelector('.faq-answer');
+      const isOpen = item.classList.contains('open');
+
+      // Close all
+      document.querySelectorAll('.faq-item.open').forEach(openItem => {
+        openItem.classList.remove('open');
+        openItem.querySelector('.faq-answer').style.maxHeight = '0';
+      });
+
+      // Open clicked (if wasn't open)
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // ─────────────────────────────────────────────
+  // 5. PROJECTS FILTER
+  // ─────────────────────────────────────────────
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Update active button
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filter = btn.getAttribute('data-filter');
+
+      projectCards.forEach(card => {
+        if (filter === 'all' || card.getAttribute('data-level') === filter) {
+          card.style.display = '';
+          card.style.animation = 'fadeInUp 0.4s ease forwards';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // ─────────────────────────────────────────────
+  // 6. EDITOR TABS INTERACTION
+  // ─────────────────────────────────────────────
+  const editorTabs = document.querySelectorAll('.tab');
+  editorTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      editorTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+
+  // ─────────────────────────────────────────────
+  // 7. ACTIVE NAV LINK ON SCROLL
+  // ─────────────────────────────────────────────
+  const sections = document.querySelectorAll('section[id]');
+  const navLinkEls = document.querySelectorAll('.nav-links a[href^="#"]');
+
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinkEls.forEach(link => {
+          link.classList.remove('active-link');
+          if (link.getAttribute('href') === `#${id}`) {
+            link.classList.add('active-link');
+          }
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  sections.forEach(s => sectionObserver.observe(s));
+
+  // ─────────────────────────────────────────────
+  // 8. PROGRESS BARS ANIMATE ON SCROLL
+  // ─────────────────────────────────────────────
+  const progressObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.dp-fill, .progress-bar').forEach(bar => {
+          const targetWidth = bar.style.width;
+          bar.style.width = '0%';
+          setTimeout(() => {
+            bar.style.transition = 'width 1.2s cubic-bezier(0.4,0,0.2,1)';
+            bar.style.width = targetWidth;
+          }, 200);
+        });
+        progressObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.dashboard-mockup, .path-card').forEach(el => {
+    progressObserver.observe(el);
+  });
+
+  // ─────────────────────────────────────────────
+  // 9. TYPING EFFECT in hero editor
+  // ─────────────────────────────────────────────
+  const typingEl = document.querySelector('.code-line.indent3 .c-text');
+  if (typingEl) {
+    const text = 'أهلًا بك في CodeNest';
+    typingEl.textContent = '';
+    let i = 0;
+    function typeNext() {
+      if (i < text.length) {
+        typingEl.textContent += text[i];
+        i++;
+        setTimeout(typeNext, 60);
+      }
+    }
+    setTimeout(typeNext, 1000);
+  }
+
+  // ─────────────────────────────────────────────
+  // 10. HOVER PARTICLE EFFECT on CTA button
+  // ─────────────────────────────────────────────
+  const heroPrimaryBtn = document.querySelector('.btn-hero-primary:not(.large)');
+  if (heroPrimaryBtn) {
+    heroPrimaryBtn.addEventListener('mousemove', (e) => {
+      const rect = heroPrimaryBtn.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      heroPrimaryBtn.style.background = `radial-gradient(circle at ${x}px ${y}px, #00f0c2, #00b891)`;
+    });
+
+    heroPrimaryBtn.addEventListener('mouseleave', () => {
+      heroPrimaryBtn.style.background = '';
+    });
+  }
+
+  // ─────────────────────────────────────────────
+  // 11. ADD CSS ANIMATION for filtered cards
+  // ─────────────────────────────────────────────
+  const styleSheet = document.createElement('style');
+  styleSheet.textContent = `
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .nav-links a.active-link {
+      color: var(--accent) !important;
+      background: var(--accent-dim) !important;
+      border-radius: 6px;
+    }
+  `;
+  document.head.appendChild(styleSheet);
+
+  // ─────────────────────────────────────────────
+  // 12. TOOLTIP for run button
+  // ─────────────────────────────────────────────
+  const runBtn = document.querySelector('.run-btn');
+  if (runBtn) {
+    runBtn.addEventListener('click', () => {
+      const original = runBtn.innerHTML;
+      runBtn.innerHTML = '<i class="fas fa-check"></i> <span>تشغيل ناجح!</span>';
+      runBtn.style.background = 'linear-gradient(135deg, #10b981, #059669)';
+      setTimeout(() => {
+        runBtn.innerHTML = original;
+        runBtn.style.background = '';
+      }, 2000);
+    });
+  }
+
+  // ─────────────────────────────────────────────
+  // 13. HERO ENTRANCE ANIMATION
+  // ─────────────────────────────────────────────
+  const heroContent = document.querySelector('.hero-content');
+  const heroVisual = document.querySelector('.hero-visual');
+
+  if (heroContent) {
+    heroContent.style.opacity = '0';
+    heroContent.style.transform = 'translateY(30px)';
+    setTimeout(() => {
+      heroContent.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+      heroContent.style.opacity = '1';
+      heroContent.style.transform = 'translateY(0)';
+    }, 100);
+  }
+
+  if (heroVisual) {
+    heroVisual.style.opacity = '0';
+    heroVisual.style.transform = 'translateY(40px)';
+    setTimeout(() => {
+      heroVisual.style.transition = 'opacity 0.8s ease 0.3s, transform 0.8s ease 0.3s';
+      heroVisual.style.opacity = '1';
+      heroVisual.style.transform = 'translateY(0)';
+    }, 100);
+  }
+
+  // ─────────────────────────────────────────────
+  // 14. COMMUNITY FEED — live feel
+  // ─────────────────────────────────────────────
+  const feedCards = document.querySelectorAll('.feed-card');
+  let currentCard = 0;
+
+  function pulseNextCard() {
+    feedCards.forEach(c => c.style.boxShadow = '');
+    if (feedCards[currentCard]) {
+      feedCards[currentCard].style.boxShadow = '0 0 0 1px rgba(0, 212, 170, 0.4), 0 4px 20px rgba(0, 212, 170, 0.1)';
+    }
+    currentCard = (currentCard + 1) % feedCards.length;
+  }
+
+  setInterval(pulseNextCard, 3000);
+
+  // ─────────────────────────────────────────────
+  // 15. KEYBOARD accessibility for FAQ
+  // ─────────────────────────────────────────────
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const isOpen = btn.closest('.faq-item').classList.contains('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  console.log('%c🐦 CodeNest — منصة البرمجة التفاعلية', 'color: #00d4aa; font-size: 14px; font-weight: bold;');
+  console.log('%cتعلّم. ابنِ. شارك.', 'color: #8896b3; font-size: 11px;');
+});
